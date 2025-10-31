@@ -1,0 +1,63 @@
+/* Завдання 1 */
+h3:first-child {
+    color: pink;
+}
+#greycol {
+    color: gray;
+}
+.text-box div p {
+    color: red;
+}
+p:nth-child(7) {
+    color: green;
+}
+.yellow {
+    color: yellow;
+}
+
+/* Завдання 2 */
+.subjects-list {
+    background-color: gray;
+}
+.subject:nth-child(2) {
+    color: red;
+}
+.subject:nth-child(3) {
+    color: orange;
+}
+.subject:nth-child(4) {
+    color: yellow;
+}
+.subject:nth-child(5) {
+    color: green;
+}
+.subject:nth-child(6) {
+    color: lightskyblue;
+}
+.subject:nth-child(7) {
+    color: blue;
+}
+.subject:nth-child(8) {
+    color: purple;
+}
+.subject:last-child {
+    color: pink;
+}
+.day:first-child {
+    color: brown;
+}
+.subject:hover {
+    background-color: coral;
+}
+.subject:active {
+    background-color: aqua;
+}
+.subject:focus {
+    background-color: bisque;
+}
+.subject:focus-within {
+    background-color: red;
+}
+.subject:focus-visible {
+    background-color: black;
+}
